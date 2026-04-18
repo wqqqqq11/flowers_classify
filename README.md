@@ -19,8 +19,7 @@ flowers_classify/
 │   ├── model.py          # 模型架构定义（GeM池化、ECA注意力、多头分类器）
 │   ├── train.py          # 训练脚本（含数据增强、EMA、混合精度）
 │   ├── predict.py        # 推理预测脚本
-│   ├── utils.py          # 工具函数（可视化、指标计算、模型保存）
-│   └── requirements.txt  # 依赖包
+│   └── utils.py          # 工具函数（可视化、指标计算、模型保存）
 ├── model/
 │   ├── config.json       # 训练配置（超参数、路径设置）
 │   └── best_model.pth    # 最佳模型权重
@@ -30,6 +29,7 @@ flowers_classify/
 ├── 训练日志/
 │   └── training_log.csv  # 训练过程记录
 └── results/              # 输出结果（混淆矩阵、预测可视化）
+└── requirements.txt  # 依赖包
 ```
 
 ## 模型架构
